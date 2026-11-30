@@ -5,10 +5,10 @@
 **Semester:** 3rd Semester (2nd Year B.Tech CSE) | Academic Year: 2026–2027  
 **Group No.:** 12  
 
-1 Aman Shaw LT51
-2 Md Danish Iqbal LT52
-3 Md Ghafoor Khan LT53
-4 Sunendu Roy LT54 
+1 Aman Shaw LT45
+2 Md Danish Iqbal LT46
+3 Md Ghafoor Khan LT47
+4 Sunendu Roy LT48
 
 ## Project Overview
 The **Smart Billing & Discount Calculator** is a lightweight, Python application designed for small retail counters. It automates item-by-item billing, applies tiered slab discounts, calculates 5% post-discount GST, displays an aligned invoice on the terminal, and saves a permanent transaction copy to `bill.txt`.
